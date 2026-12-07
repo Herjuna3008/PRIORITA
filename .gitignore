@@ -1,0 +1,6 @@
+# rahasia lokal (API key Gemini)
+.streamlit/secrets.toml
+__pycache__/
+# bobot IndoBERT 475 MB: disimpan di GitHub Release model-v1, diunduh otomatis oleh layanan.py
+artifacts/indobert_classifier.npz
+*.part

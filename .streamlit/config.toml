@@ -1,0 +1,30 @@
+# Tema gelap "pusat komando" dengan warna dari logo UMN (navy #09467C) dan Sistem Informasi (ungu #5B308E).
+# Kontras sudah dicek: teks utama 15:1, teks sekunder 7:1, tombol (putih di atas biru) 4,8:1.
+[theme]
+base = "dark"
+primaryColor = "#1F74C2"
+backgroundColor = "#0A1220"
+secondaryBackgroundColor = "#16233D"
+textColor = "#E6ECF5"
+linkColor = "#6DB3F2"
+borderColor = "#23324F"
+dataframeBorderColor = "#23324F"
+dataframeHeaderBackgroundColor = "#111C31"
+showWidgetBorder = true
+baseRadius = "8px"
+headingFontWeights = 600
+redColor = "#FF6B6B"
+orangeColor = "#F2B33D"
+greenColor = "#43C97F"
+blueColor = "#6DB3F2"
+violetColor = "#A98BDB"
+
+[theme.sidebar]
+backgroundColor = "#0D1729"
+secondaryBackgroundColor = "#16233D"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+maxUploadSize = 20

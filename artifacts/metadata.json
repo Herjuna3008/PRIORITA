@@ -1,0 +1,45 @@
+{
+  "label_columns": [
+    "Housing",
+    "Infrastructure",
+    "Health",
+    "Basic Needs",
+    "Livelihood"
+  ],
+  "need_order": [
+    "Health",
+    "Basic Needs",
+    "Housing",
+    "Infrastructure",
+    "Livelihood"
+  ],
+  "priority_levels": [
+    "Rendah",
+    "Sedang",
+    "Tinggi"
+  ],
+  "threshold": 0.5,
+  "max_length": 512,
+  "head_tokens": 128,
+  "checkpoints": {
+    "indobert_classifier.npz": "indobert_best.npz",
+    "resnet18_classifier.npz": "resnet_best.npz",
+    "fusion_head.npz": "hybrid_fusion_mdrop_seed42_best.npz"
+  },
+  "metrics": {
+    "prioritas_tfidf": {
+      "val_macro_f1": 0.7381,
+      "test_macro_f1": 0.6609,
+      "test_accuracy": 0.7179
+    },
+    "kebutuhan_tfidf": {
+      "test_macro_f1": 0.68
+    },
+    "kebutuhan_indobert": {
+      "test_macro_f1": 0.8542
+    },
+    "kebutuhan_hybrid": {
+      "test_macro_f1": 0.8662
+    }
+  }
+}
