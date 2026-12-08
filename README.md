@@ -76,3 +76,16 @@ Bobot IndoBERT (475 MB) melebihi batas 100 MB GitHub, jadi disimpan sebagai lamp
 - Data test hanya 78 berita (18 Tinggi); recall Tinggi model prioritas 0,556. Tanda **cek ulang** muncul kalau teks menyebut korban meninggal, hilang, atau warga terisolasi tetapi level dari model bukan Tinggi.
 - Fakta dan angka diambil dengan pola teks dan bisa keliru (misalnya jumlah korban hilang dari dua lokasi berbeda); selalu cek kalimat buktinya.
 - Pengambilan isi berita diuji pada URL dataset: ANTARA, detik, CNN Indonesia, iNews, IDN Times, dan Republika terbaca 95–100%; Kompas hanya halaman pertama (63–85%); X/Twitter dan Tempo tidak bisa.
+
+## Data dan tim
+530 berita banjir dan longsor di Jawa Barat yang dikumpulkan sendiri dari portal berita dan X.
+Proyek mata kuliah IS794 Deep Learning, Kelompok 07, Program Studi Sistem Informasi, Universitas Multimedia Nusantara.
+
+| Nama | NIM |
+|---|---|
+| Herjuna Saputra Mahadana | 00000121450 |
+| Clarissa Agatha Darren | 00000111290 |
+| Natalie Saputra | 00000106075 |
+| Patricia Arlene Bachtar | 00000110769 |
+| Sebastianus Pradipa Widyawan | 00000111300 |
+
